@@ -1,0 +1,3 @@
+KiCad Projects:
+ - [cdbus_bridge_v6.1.zip](https://github.com/user-attachments/files/23598036/cdbus_bridge_v6.1.zip)
+ - [cdbus_bridge_v5.2.zip](https://github.com/user-attachments/files/23598037/cdbus_bridge_v5.2.zip)
